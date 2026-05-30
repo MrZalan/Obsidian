@@ -1,0 +1,1 @@
+Monosaccharides mostly have the chemical formula Cx(H2O)y, although deoxyribose does not obey this pattern.

@@ -1,0 +1,4 @@
+- A mélységi bejárás egy másik klasszikus alkalmazása
+- egy irányított gráf erősen összefüggő komponenseinek meghatározása
+- egy irányított gráf erősen összefüggő, ha minden u,v csúcsára igaz, hogy van irányított út u-ból v-be és v-ből u-ba is
+- félig összefüggő ha legalább az egyik irány igaz

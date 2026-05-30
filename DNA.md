@@ -1,0 +1,8 @@
+- contained in all [[cell]]s serves as a template for all cellular activity
+- its [[sugar]] molucule is [[deoxyribose]]
+- consists of 4 [[nucleobase]]s
+	- [[adenine]]
+	- [[cytosine]]
+	- [[guanine]]
+	- [[thymine]]
+- whose order determine its primary structure

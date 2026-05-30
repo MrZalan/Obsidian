@@ -1,0 +1,2 @@
+- [[nucleid acids]] ([[DNA]]) and proteins found in the [[eukaryotic]] [[nucleus]]
+- 

@@ -1,0 +1,2 @@
+- makes up all life on Earth
+- in some tissues cells link together into a grid

@@ -1,0 +1,7 @@
+## [[Relációs adatmodell]]
+## [[Egyed-kapcsolat modell]]
+## [[EK modell átalakítása relációs adatmodellbe]]
+## [[Relációs algebra]]
+## [[SQL]]
+## [[Az SQL procedurális kiterjesztése]]
+## [[Relációs adatbázis-sémák tervezése]]
