@@ -1,0 +1,20 @@
+-  polymer of subunits called nucleotides
+	- each of which contains a five-carbon sugar molecule, a phosphate ion, and a nucleobase
+	- the only differing characteristic of nucleotides is their bases
+	- a molecule of nucleic acid can be identified by its sequence of bases
+- The only two naturally appearing nucleic acids are RNA (whose sugar is called ribose) and DNA (whose sugar is deoxyribose)
+	- 4 nucleobases
+	- thymine in DNA is replaced with uracil in RNA
+-  responsible for encoding traits
+	- DNA is transcribed into RNA, which is translated into proteins that drive cellular functions, which eventually manifests itself as traits in a multicellular organism
+- structure of RNA and DNA:
+	- formed by sugar and phosphate molecules linking together into an alternating chain called a sugar-phosphate backbone
+	- the five carbon atoms of the sugar molecule are arranged in a clockwise ring and labeled 1', 2', 3', 4', 5'
+	- The 5' carbon atom of one sugar molecule is then linked to the phosphate ion (PO4) of the same nucleotide
+	- which is then joined to the 3' carbon atom of the next sugar molecule
+		- -> phosphodiester bond
+	- RNA is single-stranded
+	- the bases of a strand of DNA bond with bases in an opposing strand to form a double-stranded molecule
+		- adenine bonds with thymine and cytosine bonds with guanine
+		-  which then twists into a double helix shape
+![[Pasted image 20260529164314.png]]

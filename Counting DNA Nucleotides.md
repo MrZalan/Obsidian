@@ -1,0 +1,5 @@
+- [[cell]] -> building block of life
+- [[nucleus]]: hub of cellular activity (in [[eukaryotic]] cells)
+	- densely filled with a stew of macromolecules called [[chromatin]]
+	- 
+	- 

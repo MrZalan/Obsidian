@@ -1,0 +1,3 @@
+- Pyrimidines are nucelobases with a single-ring structure, in contrast to the larger [[purines]], which feature a double ring
+- comprise of [[cytosine]], [[thymine]], [[guanine]]
+- 

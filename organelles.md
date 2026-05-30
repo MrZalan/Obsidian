@@ -1,0 +1,1 @@
+A structure in the cell that serves as the central hub for some particular group of cellular functions.

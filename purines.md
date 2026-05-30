@@ -1,0 +1,2 @@
+- nucleobase with a double-ring structure
+- comrise of [[adenine]] and [[guanine]]

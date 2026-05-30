@@ -1,0 +1,14 @@
+- Befejezéskor egy legrövidebb utak fáját kapunk
+- A Bellman-Ford és a DAG negatív élsúlyokkal is tud dolgozni, a Dijkstra nem
+- Amennyiben a gráf tartalmaz a start csúcsból elérhető negatív összsúlyú kört, akkor a legrövidebb utak problémának nincs megoldása
+- Alapvetően irányított gráfokkal foglalkozunk, de a feladat irányítatlan gráfok esetén is megoldható
+    - Ebben az esetben nem engedhetünk meg negatív éleket egy forrásból sem
+- d(u): oda vezető eddig talált legrövidebb út hossza
+- p(u): u csúcs közvetlen megelőzője
+- amennyiben rövidebb utat találunk módosítjuk a d és p értékeket
+- start csúcsra:
+	- d(s)=0
+	- p(s)=/O
+	- ha v nem érhető el s-ből:
+		- d(v)=végtelen
+		- p(v)=/O
