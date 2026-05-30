@@ -1,0 +1,251 @@
+{
+  "main": {
+    "id": "7726257cdedb8189",
+    "type": "split",
+    "children": [
+      {
+        "id": "fbe7243fc4196a55",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "741cf3505ca7d903",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          },
+          {
+            "id": "6eb6757ab4a00670",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Tranzakciókezelés.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Tranzakciókezelés"
+            }
+          },
+          {
+            "id": "e6dacd57101599f1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "TDK előadás.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "TDK előadás"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "3d7ef4e5fd4abf91",
+    "type": "split",
+    "children": [
+      {
+        "id": "410970ed0a5d0216",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "21cf0dde90fe230a",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "abf4f8cec49deab5",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "8ebf3f7cbc21d01f",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "e807473df2cd9635",
+    "type": "split",
+    "children": [
+      {
+        "id": "bf834a0733e25ff5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ab59cc37ac67207d",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Trees.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Trees"
+            }
+          },
+          {
+            "id": "acb57cd57e66ba9a",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Trees.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Trees"
+            }
+          },
+          {
+            "id": "c9dad4ffc677aa36",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "73e41ba442e28091",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "c78a0bd9992d0680",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Trees.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Trees"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "e6dacd57101599f1",
+  "lastOpenFiles": [
+    "Tranzakciókezelés.md",
+    "note.md",
+    "Pasted image 20260526205627.png",
+    "Pasted image 20260526205605.png",
+    "Pasted image 20260526205531.png",
+    "Pasted image 20260526205203.png",
+    "Pasted image 20260526205112.png",
+    "Pasted image 20260526204907.png",
+    "Adatbázisok optimalizálása és konkurencia kezelése.md",
+    "Lekérdezések végrehajtása, optimalzálása.md",
+    "TDK előadás.md",
+    "Pasted image 20260526191431.png",
+    "Pasted image 20260526191418.png",
+    "Pasted image 20260523163331.png",
+    "Pasted image 20260523162819.png",
+    "Indexstruktúrák.md",
+    "Adatbázis-kezelő rendszerek feladata, részei.md",
+    "Cybersecurity Course.md",
+    "Artificial Intelligence.md",
+    "Sofware Security.md",
+    "Dirty Cow.md",
+    "Heartbleed.md",
+    "Log4Shell.md",
+    "Malware and Antivirus.md",
+    "Mobile Security.md",
+    "Password Security.md",
+    "Cryptography.md",
+    "Web Security.md",
+    "Physical Security.md",
+    "Network Security.md",
+    "SSl, TLS.md",
+    "Social Engineering.md",
+    "Information Gathering.md",
+    "Subdomain enumeration.md",
+    "OSINT.md",
+    "Basics.md",
+    "SSl"
+  ]
+}

@@ -1,0 +1,26 @@
+- nagy tömegű adat biztonságos tárolása
+- gyors lekérdezhetőség és módosítáa
+- egyszerre több felhasználó számára
+- adatmanipuláció: DML
+- definiálás: DDL
+![[Pasted image 20260522160019.png|373]]
+- lekérdezésfordító:
+	- elemzi és optimalizálja a lekérdezést
+	- elkészíti a lekérdezéstervet
+- végrehajtómotor:
+	- lekérdezésfordítótól megkapja a tervet
+	- kisebb adatdarabokra vonatkozó kérések sorozatát adja át az erőforrás-kezelőnek
+- erőforrás-kezelő:
+	- ismeri a relációkat tartalmazó adatfájlokat
+	- adatkéréseket lefordítja lapokra, amit átad a pufferkezelőnek
+- pufferkezelő:
+	- másodlagos adattárolóról beolvassa az adatokat a központi memória puffereibe
+- tárkezelő:
+	- adatokat ír-olvas a másodlagos adattárolóról
+- tranzakciókezelő:
+	- lekérdezéseket és más tevékenységeket tranzakciókba szervezi
+	- ezeket atomosan és elkülöníthetően kell végrehajtani -> ACID
+	- tranzakciók végrehajtása
+	- naplózás
+	- helyreállítás
+	- konlurenciakezelés
