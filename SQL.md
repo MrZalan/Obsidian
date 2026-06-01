@@ -20,7 +20,7 @@
 - SELECT: milydn típusú sort szeretnénk az eredményben látni
 - FROM: a tábla neve vagy relációk összekapcsolása, illetve szorzata
 - WHERE: milyen feltételeknek kell eleget tenni a soroknak
-![[Pasted image 20260520113554.png]]
+![[Pasted image 20260520113554.png|235]]
 
 **Összekapcsolások**
 - Descartes-szorzat: R CROSS JOIN S

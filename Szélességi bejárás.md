@@ -1,6 +1,6 @@
 - adott gráf s kezdőcsúccsal
 - módszeresen megvizsgálja a gráf éleit -> rátalál minden s-ből elérhető csúcsra
-- a legrövidebb utak feszítőfáját adja meg -> csak a távolság számít a súly nem
+- ==a legrövidebb utak feszítőfáját adja meg== -> csak a távolság számít a súly nem
 - a már elért és a még felfedezetlen csúcsok közötti határvonalat egyenletesen terjeszti ki a határ teljes széltében
 - Minden szintet teljesen feldolgoz, mielőtt a következőre lépne
 

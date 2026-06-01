@@ -1,7 +1,7 @@
-- mohó algoritmus (adott pillanatban legjobbnak látszó élt részesíti előnyben)
+- ==mohó algoritmus (adott pillanatban legjobbnak látszó élt részesíti előnyben)==
 - A gráf éleit súlyuk szerint monoton növekvő sorrendben veszi sorba
 - A kört képző éleket eldobja
-- invariáns: A G = (V,E) összefüggő, irányítatlan, élsúlyozott gráf feszítő erdeje (V,A), és A részhalmaza a G valamelyik minimális feszítőfája élhalmazának
+- ==invariáns: A G = (V,E) összefüggő, irányítatlan, élsúlyozott gráf feszítő erdeje (V,A), és A részhalmaza a G valamelyik minimális feszítőfája élhalmazának==
 - az algoritmus ellenőrzi, hogy a gráf összefüggő e (ha igen k=1, ha nem k>1 értékkel tér vissza)
 
 **Működése**

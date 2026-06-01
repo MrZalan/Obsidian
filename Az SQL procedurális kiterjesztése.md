@@ -39,7 +39,7 @@
 - alapvetően egy tuple-változó ami végigmegy egy lekérdezés eredményének minden tuple-én
 - DECLARE <sormutató> CURSOR FOR (<lekérdezés>)
 - előtte szükséges OPEN <sormutató>
-	![[Pasted image 20260521110405.png]]
+	![[Pasted image 20260521110405.png|377]]
 
 ## PL/SQL
 - nem csak tárolni lehet eljárásokat, hanem futtatni is lehet a generic query interface-ből

@@ -1,6 +1,6 @@
-- Előfeltétele, hogy **a gráfban nem lehet negatív súlyú él**
-- **minden csúcsot és minden élt legfeljebb egyszer dolgoz fel**
-- mohó algoritmus
+- Előfeltétele, hogy ==**a gráfban nem lehet negatív súlyú él**==
+- ==**minden csúcsot és minden élt legfeljebb egyszer dolgoz fel**==
+- ==mohó algoritmus==
 	- minden lépésben azt a csúcsot választja kiterjesztésre, melybe a start csúcsból a legrövidebb utat találta
 
 **Működése**
@@ -19,7 +19,7 @@
 4. ha egy gyerekcsúcs (v) nem kész, és jelenleg hozzávezető út súlya kisebb, mint az eddigi, akkor: a szülőjét u-ra állítjuk (p(v)=u) és súlyát frissítjük (d(v)=d[u]+d(u,v))
 5. a többi csúcsot kihagyjuk
 
-![[Pasted image 20260519100110.png]]
+![[Pasted image 20260519100110.png|451]]
 
 
 **Műveletigény**

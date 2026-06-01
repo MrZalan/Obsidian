@@ -36,7 +36,6 @@ Az egyed-kapcsolat (ER) modell átalakítása relációs sémává egy struktur�
 • Idegen kulcs (FK): Egy másik tábla elsődleges kulcsára hivatkozik, megteremtve a kapcsolatot. Szaggatott aláhúzással vagy (FK) jelöléssel jelezzük.t
 
 **6. Alosztály átírása**
-
 Objektumorientált (OO) leképezés
 
 Itt **csak az alosztályokból lesz tábla**, a szuperosztályból nem készítünk külön relációt.
@@ -68,21 +67,12 @@ Itt **a szuperosztály és minden alosztály is külön táblát kap**.
     
 
 Nullértékes leképezés
-
 Itt az egész hierarchiát **egyetlen nagy, közös táblába** vonjuk össze.
-
 - **Hogyan működik?** Létrehozunk egyetlen relációt, amely tartalmazza a szuperosztály és **az összes** alosztály minden attribútumát.
-    
 - **Mi történik a hiányzó adatokkal?** Ha egy egyed nem tagja valamelyik alosztálynak, akkor az ahhoz tartozó specifikus attribútumok helyére `NULL` (üres) érték kerül.
-    
 - **Típusjelző (Diszkriminátor) oszlop:** Gyakran kiegészítik egy extra oszloppal (pl. `Típus`), ami megmondja, hogy az adott sor melyik alosztály(ok)ba tartozik (pl. "D" mint diák, "T" mint tanár).
-    
 - **Példa:**
-    
-    - Eredmény: `Személy(SSZ, Név, Típus, Átlag, Fizetés)`.
-        
-    - Ha valaki csak diák, akkor a _Fizetés_ oszlopában `NULL` lesz.
-        
+    - Eredmény: `Személy(SSZ, Név, Típus, Átlag, Fizetés)`. 
+    - Ha valaki csak diák, akkor a _Fizetés_ oszlopában `NULL` lesz.    
 - **Mikor ideális?** Ha kevés alosztály van, és azoknak csak nagyon kevés saját attribútumuk van. Nincs szükség `JOIN` műveletekre, a keresés nagyon gyors.
-    
 - **Hátránya:** Ha sok alosztály van sok specifikus tulajdonsággal, a tábla tele lesz memóriát/tárhelyet pazarló `NULL` értékekkel (ritka/sparse tábla).

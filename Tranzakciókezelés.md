@@ -124,7 +124,7 @@ b. Add meg az UNDO/REDO naplózás UR2 szabályát.
 - A `<COMMIT T>` naplóbejegyzést azonnal a lemezre kell írni, amint megjelenik a naplóban
 
 c. Add meg a helyreállítás algoritmusát UNOD/REDO naplózás esetén.
-![[Pasted image 20260526204907.png]]
+![[Pasted image 20260526204907.png|377]]
 
 d. Ellenőrzőpont képzés UNOD/REDO esetén, helyreállítás
 
@@ -152,7 +152,7 @@ c. Mi az a megelőzési gráf?
     
 - az i csúcsból a j csúcsba akkor vezet irányított él, ha Ti < Tj
     
-    ![[Pasted image 20260526205112.png]]
+    ![[Pasted image 20260526205112.png|360]]
     
 
 d. Hogyan működik a megelőzési gráf, mire használjuk?
@@ -200,7 +200,7 @@ a. Hogyan működik a zárolás, ha két típusú zárunk van (osztott és kizá
 
 b. Mi az a kompatibilitási mátrix, mire használhatjuk?
 
-![[Pasted image 20260526205203.png]]
+![[Pasted image 20260526205203.png|354]]
 
 c. Hogyan működik a zárak felminősítése?
 
@@ -240,8 +240,8 @@ b. Mi az a zártábla? Hogyan épül fel?
 - zárolási információkat tartalmaz
     
     - csoportos mód → az adatelemre kiadott legerősebb zár
-        ![[Pasted image 20260526205605.png]]
+        ![[Pasted image 20260526205605.png|366]]
         
     - várakozási bit → van e legalább egy tr. amely az A zárolására várakozik
-        ![[Pasted image 20260526205627.png]]
+        ![[Pasted image 20260526205627.png|345]]
     

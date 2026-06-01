@@ -3,7 +3,7 @@
 - egyedhalmaz: ~ OOP osztály fogalma (hasonló egyedek összessége)
 - attribútum: egyedek tulajdonságai (atomi értékűek)
 - kapcsolatok: más egyedhalmazokkal való kapcsolatok
-	![[Pasted image 20260520091845.png]]
+	![[Pasted image 20260520091845.png|382]]
 - séma: E(A1,...An) egyedhalmaz séma
 	- DOM(Ai): a lehetséges értékek halmaza
 - előfordulás: konkrét egyedek

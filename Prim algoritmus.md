@@ -1,4 +1,4 @@
-- mohó algoritmus
+- ==mohó algoritmus==
 - az A halmaz élei egyetlen fát formáznak
 - A fa építése egy tetszőlegesen kiválasztott gyökércsúcsból indul
 - addig növekszik, amíg az összes csúcsot el nem értük

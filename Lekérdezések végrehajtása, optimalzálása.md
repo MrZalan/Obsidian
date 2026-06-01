@@ -53,7 +53,6 @@
 - duplikátumok törlése: az eredményt rendezzük az összes mező szerint, így a duplikáltak szomszédosak lesznek -> ezeket kell eldobni
 
 ## Összekapcsolások
-
 **Nested loop join**
 - Sor alapú:
 	- R és S két összekapcsolandó reláció

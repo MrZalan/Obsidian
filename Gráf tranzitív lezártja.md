@@ -5,7 +5,7 @@
 - tranzitív lezárthoz Warshall algoritmus
 	- nn-es logikai mátrixot használunk
 	- ij értéke igaz (1) ha az i és j címkéjű csúcsok között vezet út
-	![[Pasted image 20260519150413.png]]
+	![[Pasted image 20260519150413.png|218]]
 	
 
 **Műveletigény**

@@ -1,5 +1,5 @@
 - a gráf összes élét és csúcsát érintjük
-- A végeredmény egy mélységi feszítőfa vagy egy mélységi feszítőerdő lesz, attól függően, hogy a gráf összefüggő volt-e
+- ==A végeredmény egy mélységi feszítőfa vagy egy mélységi feszítőerdő lesz, attól függően, hogy a gráf összefüggő volt-e==
 
 **Az algoritmus**
 - az utoljára elért, új kivezető élekkel rendelkező v csúcsból még nem vizsgált éleket derítjük fel

@@ -1,5 +1,5 @@
-- minimális feszítőfa: egy összefüggő, irányítatlan gráfban található legkisebb élsúlyú feszítőfa
-- feszítőfa: egy olyan fa, ami a gráf összes csúcsát tartalmazza és élei az eredeti gráf élei közül valók
+- minimális feszítőfa: ==egy összefüggő, irányítatlan gráfban található legkisebb élsúlyú feszítőfa==
+- feszítőfa: ==egy olyan fa, ami a gráf összes csúcsát tartalmazza és élei az eredeti gráf élei közül valók==
 - m.f. nem feltételnül egyértelmű, de annak súlya igen
 - feszítő erdő: A G = (V, E) irányítatlan gráf feszítő erdeje a T = (V, F) gráf, ha F v. részhalmaza E és T olyan irányítatlan gráf, aminek mindegyik komponense irányítatlan fa, a fák páronként diszjunktak, és együtt éppen lefedik a G csúcshalmazát.
 - biztonságos él: ha ezzel bővítve egy A élhalmazt, G összefüggő, irányítatlan, élsúlyozott gráf valamelyik minimális feszítőfája élhalmazának a részhalmaza marad A
